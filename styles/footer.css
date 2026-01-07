@@ -1,0 +1,6 @@
+:root {
+  --footer-bg: #0B252E;        /* fondo footer */
+  --footer-text: #B7D1D9;      /* texto normal */
+  --footer-muted: #7FA8B3;     /* texto menos importante */
+  --footer-accent: #057045;   /* detalles / nombre */
+}

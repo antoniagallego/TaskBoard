@@ -1,0 +1,35 @@
+:root {
+  /* Base */
+  --background: #b7cfd68b;
+  --cards: #2E6F7E;
+
+  /* Text */
+  --text: #FFFFFF;
+  --secondary_text: #B7D1D9;
+
+  /* Accent */
+  --title-color: #057045;
+  --accent-color: #2ecc71;
+}
+
+body{
+    background-color: var(--background);
+    margin: 0;
+    max-width: 100%;
+}
+
+.boxes {
+  display: flex;
+  width: 100%;
+  padding: 2rem;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+.boxes > div {
+  flex: 1;
+  padding: 1rem;
+  background-color: var(--background);
+  border-radius: 3%;
+  border-color: black;
+}

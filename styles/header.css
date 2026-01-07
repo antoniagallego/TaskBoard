@@ -1,0 +1,14 @@
+:root {
+  --header-bg: #123844;        /* fondo header */
+  --header-card: #1F5563;      /* cards / clima */
+  --header-title: #FFFFFF;     /* título principal */
+  --header-text: #B7D1D9;      /* texto secundario */
+  --header-accent: #2ecc71;    /* iconos / acciones */
+}
+
+body .header{
+  background-color: var(--header-bg);
+  padding: 1.5rem 3rem;
+  margin: 0;
+}
+
